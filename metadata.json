@@ -1,0 +1,6 @@
+{
+  "name": "Mastery AI Classroom",
+  "description": "An interactive adaptive learning classroom powered by Gemini, featuring personalized roadmap generation, real-time AI tutoring, custom analogy explanations, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
